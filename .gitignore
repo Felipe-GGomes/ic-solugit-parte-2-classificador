@@ -1,0 +1,20 @@
+# repositorios clonados pelo notebook
+flask/
+scikit-learn/
+
+# arquivos gerados ao rodar o notebook (mudam a cada execucao)
+/commits_dataset.csv
+/amostra_manual.csv
+/resultados_tfidf.csv
+/resultados_sbert.csv
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# sistema
+.DS_Store
+Thumbs.db
